@@ -21,25 +21,39 @@ An end-to-end retail exploratory data analysis (EDA) and business intelligence p
 * Revenue consistently peaks in **January–February** (reaching a record high of **$2.19M** in `2024-01`) and **July–August**, while dipping during **September–October** (lowest at **$722.73K** in `2023-09`).
 
 ### 2. Which product categories generate the highest sales and profit?
+
+![Top_categories](top_categories.PNG)
 * **Electronics** leads by a wide margin with **$40.79M** in sales (**55.7%**) and **$11.85M** in profit (**56.2%**).
 * **Household** (**$8.19M** sales / **$2.36M** profit) and **Personal Care** (**$8.18M** sales / **$2.12M** profit) rank second and third.
 * Together, the top three categories drive **78.1%** of total sales and **77.4%** of total profit, while **Snacks** (**30.1%**), **Beverages** (**29.9%**), and **Grocery** (**29.8%**) post strong margin percentages.
 
 ### 3. Which subcategories lead in sales and profit across the portfolio?
+
+![Top Products](Top_profitable_products.PNG)
+
 * **Batteries** (**$12.53M** sales / **$3.96M** profit, **31.6%** margin) and **Cables** (**$11.49M** sales / **$3.39M** profit, **29.5%** margin) are the top subcategories, followed by **Chargers** (**$9.23M** sales / **$2.31M** profit) and **Mobile Accessories** (**$7.54M** sales / **$2.18M** profit).
 * Across the top 10 subcategories (`$54.21M` sales / `$15.57M` profit), the top four tech subcategories account for **75.2%** of sales and **76.1%** of profit.
 * **Canned Goods** (**32.7%**) and **Detergent** (**32.1%**) show the highest margin percentages, whereas **Skincare** sits lower at **22.8%**.
 
 ### 4. How is sales performance distributed across cities?
+
+![Regional Analysis](regional_analysis.PNG)
+
 * **Dubai** is the primary market with **$41.04M** (**56.1%** of total sales), more than double **Abu Dhabi** at **$20.49M** (**28.0%**), while **Sharjah** contributes **$11.68M** (**15.9%**).
 * **Dubai** and **Abu Dhabi** together generate **84.1%** of BlueMart's total sales.
 
 ### 5. How do sales channels compare (physical stores vs. direct digital vs. marketplaces)?
+
+![Sales by Channel](Sales_by_channel.PNG)
+
 * **Store** is the single largest channel at **$30.23M** (**41.3%**).
 * Owned digital channels—**Website** (**$20.30M**, **27.7%**) and **MobileApp** (**$13.10M**, **17.9%**)—combine for **$33.40M** (**45.6%**), surpassing individual physical stores.
 * Third-party marketplaces add **$9.58M** (**13.1%**), led by **Amazon.ae** (**$6.47M**, **8.8%**) and **Noon** (**$3.11M**, **4.3%**).
 
 ### 6. Which SKUs have high sales volume but relatively low profit?
+
+![Products with high sales but low profit](high_sales_low_profit.PNG)
+
 Eight high-volume SKUs (`$1.97M` total sales, `$423.97K` total profit, **21.9%** average margin) warrant margin review:
 * `Household_Paper Products_1028`: **$321.56K** sales | **$58.35K** profit (**18.1%** margin)
 * `Personal Care_Soap_1156`: **$279.94K** sales | **$53.77K** profit (**19.2%** margin)
