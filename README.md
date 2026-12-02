@@ -75,5 +75,3 @@ Eight high-volume SKUs (`$1.97M` total sales, `$423.97K` total profit, **21.9%**
 
 ---
 
-ide.png
-└── README.md
